@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @WenchengNie
-- 👀 I’m interested in animation and programming
-- 🏫 Grade 11 Student at Markville Secondary School 
+- 👀 I’m interested in programming and ai
+- 🏫 Student of UTM
 - 📫 How to reach me wenchengnie78@gmail.com
 
 <!---
