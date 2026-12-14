@@ -3,7 +3,7 @@
 - 🏫 Student of Uoft Mississauga
 - 📫 How to reach me: wenchengnie78@gmail.com
 
-6767
+67
 <!---
 WenchengNie/WenchengNie is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
